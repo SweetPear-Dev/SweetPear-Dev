@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="30" viewBox="0 0 91 30" role="img">
+  <title>FastAPI</title>
+  <desc>Icon from Simple Icons v16.40.0 (https://simpleicons.org/)</desc>
+  <style>rect{fill:#f2f6f6}text{fill:#253532}path{fill:#009688}@media(prefers-color-scheme:dark){rect{fill:#212a30}text{fill:#e6edf3}path{fill:#44d6bd}}</style>
+  <rect width="91" height="30" rx="6"/>
+  <path transform="translate(8 6) scale(.75)" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/>
+  <text x="32" y="20" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="600">FastAPI</text>
+</svg>
