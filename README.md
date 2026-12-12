@@ -15,11 +15,28 @@
 
 ## 공개 프로젝트
 
-실무에서 마주친 문제를 가상 데이터로 재현했습니다. 각 저장소에 실행 방법과 테스트를 담았습니다.
+실무에서 마주친 문제를 공개 자료와 가상 데이터로 재현했습니다. 각 저장소에 실행 방법과 테스트를 담았습니다.
 
-- **[viewport-first](https://github.com/SweetPear-Dev/viewport-first)** · 풍경 이미지 120장을 불러오는 시뮬레이터입니다. 목록 중간으로 건너뛰면 순차 로딩과 화면 우선 로딩의 대기 시간을 비교할 수 있습니다.
+- **[viewport-first](https://github.com/SweetPear-Dev/viewport-first)** · 지구 관측 이미지 12장으로 요청 120건을 시뮬레이션합니다. 목록 중간으로 건너뛰면 순차 로딩과 화면 우선 로딩의 대기 시간을 비교할 수 있습니다.
 - **[annotation-sync](https://github.com/SweetPear-Dev/annotation-sync)** · 확대율이 다른 두 지도에서 같은 지점을 표시합니다. 한쪽에서 점을 옮기면 다른 쪽에서도 같은 지형을 가리킵니다.
 - **[multisite-cms-api](https://github.com/SweetPear-Dev/multisite-cms-api)** · 사이트별로 초안과 발행본을 분리합니다. 두 편집자가 같은 버전을 수정하면 먼저 저장한 글을 보호하고 두 번째 요청에 HTTP 409를 반환합니다.
+
+<details>
+<summary><strong>세 프로젝트 실행 화면 보기</strong></summary>
+
+### 이미지 로딩 방식 비교
+
+[![같은 이미지 여섯 장을 표시할 때의 로딩 시간과 전체 요청 범위 비교](https://raw.githubusercontent.com/SweetPear-Dev/viewport-first/main/docs/demo.png)](https://github.com/SweetPear-Dev/viewport-first)
+
+### 지도 지점 동기화
+
+[![100%와 220%로 확대한 가상 지도 위에서 같은 위치를 가리키는 세 지점](https://raw.githubusercontent.com/SweetPear-Dev/annotation-sync/main/preview.png)](https://github.com/SweetPear-Dev/annotation-sync)
+
+### 사이트별 게시물 관리
+
+[![수목원 관람 시간이 다른 초안과 현재 발행본을 나란히 표시한 편집 화면](https://raw.githubusercontent.com/SweetPear-Dev/multisite-cms-api/main/docs/editor.png)](https://github.com/SweetPear-Dev/multisite-cms-api)
+
+</details>
 
 ## 오픈소스 활동
 
